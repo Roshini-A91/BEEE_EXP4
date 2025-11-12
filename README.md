@@ -1,4 +1,8 @@
-# BEEE_EXP4 HALFWAVE  AND FULL WAVE  RECTIFIERS
+# BEEE_EXP4 
+# HALFWAVE  AND FULL WAVE  RECTIFIERS
+
+# NAME: ROSHINI A
+# REG.NO: 212224230233
 
 # AIM: 
 To study the characteristics of half wave, full wave and bridge rectifier with and without filter and calculate the ripple factor, rectification efficiency and % regulation.
@@ -37,7 +41,7 @@ Rectifier efficiency is defined as the ratio of DC output power to the input pow
 3.   Connect the capacitor filter and observe the waveforms. Note down and calculate ripple factor, rectifier efficiency and %regulation using the expressions. Repeat for different capacitor values.
 4.   Repeat the above steps for full wave and bridge rectifiers.
 
-## Half wave and Full wave rectifier:
+# Half wave and Full wave rectifier:
 
 ![beee1](https://github.com/user-attachments/assets/e444287b-b71d-425b-996e-fffa60406eca)
 ![beee2](https://github.com/user-attachments/assets/c422ed01-77a0-4567-9be0-839679ca82ea)
